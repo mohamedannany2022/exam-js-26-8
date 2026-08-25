@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>NutriPlan - Food, Nutrition & Fitness Planner</title>
-    <link rel="icon" href="./src/images/favicon.png">
+    <link rel="icon" href="./images/favicon.png">
     <script>
       window.FontAwesomeConfig = { autoReplaceSvg: "nest" };
     </script>
@@ -22,13 +22,12 @@
       rel="stylesheet"
     />
     <script src="https://cdn.plot.ly/plotly-3.1.1.min.js"></script>
-    <link rel="stylesheet" href="./src/css/index.css" />
-    <link rel="stylesheet" href="./src/css/style.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="index.css" />
   </head>
   <body class="bg-gray-50 font-sans">
     <!-- Loading Overlay -->
-    <div
-      id="app-loading-overlay"
+    <div  id="app-loading-overlay"
       class="loading fixed inset-0 bg-white z-[100] flex items-center justify-center transition-opacity duration-500"
     >
       <div class="text-center">
@@ -94,7 +93,7 @@
             <li>
               <a
                 class="nav-link flex items-center gap-3 px-3 py-2.5 bg-emerald-50 text-emerald-700 rounded-lg transition-all"
-                href="#"
+                href="#meal-categories-section"
               >
                 <i class="fa-solid fa-utensils w-5"></i>
                 <span class="font-semibold">Meals & Recipes</span>
@@ -103,7 +102,7 @@
             <li>
               <a
                 class="nav-link flex items-center gap-3 px-3 py-2.5 text-gray-600 hover:bg-gray-50 rounded-lg transition-all"
-                href="#"
+                href="#products-section"
               >
                 <i class="fa-solid fa-barcode w-5"></i>
                 <span class="font-medium">Product Scanner</span>
@@ -112,7 +111,7 @@
             <li>
               <a
                 class="nav-link flex items-center gap-3 px-3 py-2.5 text-gray-600 hover:bg-gray-50 rounded-lg transition-all"
-                href="#"
+                href="#products-count"
               >
                 <i class="fa-solid fa-clipboard-list w-5"></i>
                 <span class="font-medium">Food Log</span>
@@ -171,6 +170,7 @@
             <div class="relative w-full">
               <i
                 class="fa-solid fa-search absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"
+                id="btn"
               ></i>
               <input
                 id="search-input"
@@ -181,14 +181,14 @@
             </div>
           </div>
 
-          <div class="flex items-center gap-3 overflow-x-auto pb-2">
+          <div class="flex items-center gap-3 overflow-y-auto  pb-2 nowrap" id="btnarea">
             <button
               class="px-4 py-2 bg-emerald-600 text-white rounded-full font-medium text-sm whitespace-nowrap hover:bg-emerald-700 transition-all"
             >
               All Recipes
             </button>
             <button
-              class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full font-medium text-sm whitespace-nowrap hover:bg-gray-200 transition-all"
+              class="px-4 py-2 bg-gray-100 text-gray-700 rounded-full font-medium text-sm whitespace-nowrap hover:bg-gray-200 transition-all "
             >
               Egyptain
             </button>
@@ -235,7 +235,7 @@
         </div>
       </section>
 
-      <section id="all-recipes-section" class="px-8 py-8 bg-gray-50">
+      <section id="all-recipes-section" class="ressec px-8 py-8 bg-gray-50">
         <div>
           <div class="flex items-center justify-between mb-6">
             <div>
